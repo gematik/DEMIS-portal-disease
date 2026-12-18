@@ -2,6 +2,9 @@
 
 # Release portal-disease
 
+## Release 1.9.7
+- Updated minor/patch versions of dependencies
+
 ## Release 1.9.6
 - Updated minor/patch versions of dependencies
 - Added new side navigation from portal-core (FEATURE_FLAG_CORE_SIDENAV)
